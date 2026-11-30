@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26T13:59:35Z",
+  "generated": "2026-11-30T12:08:45Z",
   "sources": [
     {
       "id": "sagernet",
@@ -2040,6 +2040,24 @@
         "x",
         "youtube"
       ]
+    }
+  ],
+  "providers": [
+    {
+      "id": "sagernet",
+      "name": "SagerNet"
+    },
+    {
+      "id": "hoaxisr",
+      "name": "hoaxisr"
+    },
+    {
+      "id": "itdog",
+      "name": "ITDog"
+    },
+    {
+      "id": "runetfreedom",
+      "name": "RunetFreedom"
     }
   ]
 }

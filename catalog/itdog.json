@@ -1,0 +1,77 @@
+{
+  "generated": "2026-11-30T12:08:45Z",
+  "sources": [
+    {
+      "id": "itdog-services",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Services/{}.lst",
+      "names": [
+        "cloudflare",
+        "cloudfront",
+        "digitalocean",
+        "discord",
+        "google_ai",
+        "google_meet",
+        "google_play",
+        "hdrezka",
+        "hetzner",
+        "meta",
+        "ovh",
+        "roblox",
+        "telegram",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ]
+    },
+    {
+      "id": "itdog-categories",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/{}.lst",
+      "names": [
+        "anime",
+        "block",
+        "geoblock",
+        "hodca",
+        "news",
+        "porn"
+      ]
+    },
+    {
+      "id": "itdog-ipv4",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/{}.lst",
+      "names": [
+        "discord",
+        "google_meet",
+        "meta",
+        "roblox",
+        "telegram",
+        "twitter"
+      ]
+    },
+    {
+      "id": "itdog-ipv6",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv6/{}.lst",
+      "names": [
+        "discord",
+        "google_meet",
+        "meta",
+        "telegram",
+        "twitter"
+      ]
+    },
+    {
+      "id": "itdog-russia",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Russia/{}-raw.lst",
+      "names": [
+        "inside",
+        "outside"
+      ]
+    },
+    {
+      "id": "itdog-ukraine",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Ukraine/{}-raw.lst",
+      "names": [
+        "inside"
+      ]
+    }
+  ]
+}
