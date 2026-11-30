@@ -33,16 +33,23 @@ jobs:
       - name: Build catalog
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/build_catalog.py
+        run: python scripts/build_catalog.py || { rc=$?; [ "$rc" -eq 3 ] || exit "$rc"; echo "DROPPED=1" >> "$GITHUB_ENV"; }
 
       - name: Commit and push
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add catalog.json
+          # catalog/ holds the optional providers' files; it is absent until the first one is published.
+          paths=(catalog.json)
+          if [ -e catalog ] || [ -n "$(git ls-files catalog)" ]; then paths+=(catalog); fi
+          git add -A -- "${paths[@]}"
           git diff --cached --quiet && exit 0
           git commit -m "chore: update rule-set catalog"
           for i in 1 2 3; do
             git pull --rebase && git push && exit 0
           done
           exit 1
+
+      - name: Fail on a provider left out
+        if: env.DROPPED == '1'
+        run: exit 1
