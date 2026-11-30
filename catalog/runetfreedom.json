@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:08:45Z",
+  "generated": "2026-11-30T15:41:24Z",
   "sources": [
     {
       "id": "runetfreedom-geosite",
@@ -120,6 +120,7 @@
         "anon-v",
         "anthropic",
         "anthropic@telemetry",
+        "antifilter-download",
         "antifilter-download-community",
         "ap",
         "apa",
@@ -1539,6 +1540,7 @@
         "rthk",
         "ru-available-only-inside",
         "ru-blocked",
+        "ru-blocked-all",
         "ruanmei",
         "ruby",
         "rubychina",
