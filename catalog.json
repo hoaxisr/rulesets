@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:08:45Z",
+  "generated": "2026-12-01T22:47:28Z",
   "sources": [
     {
       "id": "sagernet",
@@ -326,6 +326,8 @@
         "category-cdn-!cn@telemetry",
         "category-cdn-cn",
         "category-cdn-cn@telemetry",
+        "category-cn-expat",
+        "category-cn-expat@!cn",
         "category-collaborate-cn",
         "category-communication",
         "category-communication@ads",
@@ -1590,6 +1592,7 @@
         "sky@cn",
         "skyeng",
         "skyperfect",
+        "skyworth",
         "slack",
         "slideshare",
         "sling",
