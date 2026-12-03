@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:47:28Z",
+  "generated": "2026-12-03T03:57:31Z",
   "sources": [
     {
       "id": "sagernet",
@@ -1195,6 +1195,7 @@
         "meizu",
         "messenger",
         "meta",
+        "meta-ai",
         "meta@ads",
         "metabrainz",
         "metacritic",

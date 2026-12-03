@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:47:28Z",
+  "generated": "2026-12-03T03:57:31Z",
   "sources": [
     {
       "id": "runetfreedom-geosite",
@@ -333,6 +333,8 @@
         "category-cdn-cn",
         "category-cdn-cn@cn",
         "category-cdn-cn@telemetry",
+        "category-cn-expat",
+        "category-cn-expat@!cn",
         "category-collaborate-cn",
         "category-communication",
         "category-communication@ads",
@@ -1610,6 +1612,7 @@
         "sky@cn",
         "skyeng",
         "skyperfect",
+        "skyworth",
         "slack",
         "slideshare",
         "sling",
