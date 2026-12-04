@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T03:57:31Z",
+  "generated": "2026-12-04T05:19:37Z",
   "sources": [
     {
       "id": "runetfreedom-geosite",
@@ -1211,6 +1211,7 @@
         "meizu",
         "messenger",
         "meta",
+        "meta-ai",
         "meta@ads",
         "metabrainz",
         "metacritic",
