@@ -12,6 +12,7 @@ on:
   push:
     paths:
       - "srs/**"
+      - "scripts/providers/**"
   workflow_run:
     workflows:
       - "Compile Domain Lists from JSON"
