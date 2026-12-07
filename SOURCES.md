@@ -29,8 +29,9 @@ Add `scripts/providers/<id>.json`, plus `scripts/providers/<id>.md` with its not
 
 FIRC routes by domain, so a provider brings domain lists, plus IP lists only for one service each (a
 messenger's or a game's own prefixes, for UDP to addresses known in advance). Country GeoIP and wide IP
-lists (`ru`, `us`, `ru-blocked`, a CDN's whole range) are not taken.
-
+lists (`ru`, `us`, `ru-blocked`, a CDN's whole range) are outside that policy.
+The optional [Geo-Aggregator provider](scripts/providers/geo-aggregator.md) follows its
+upstream catalog and includes all published GeoSite and GeoIP tags within FIRC's limits.
 
 ```json
 {
@@ -68,7 +69,7 @@ change rule-sets.
 - A provider with no source at all is left out of `providers` and gets no file. The rest is still
   published, and the run then fails, so a provider that never listed does not vanish behind a green run.
 - Provider files are written before `catalog.json`, in the same commit.
-- A file over 512 KiB (half of FIRC's 1 MiB cap) is not written, and the previous files stay.
+- A catalog over 512 KiB (FIRC's cap per optional provider) is not written, and the previous files stay.
 
 A tag that upstream deletes disappears from the catalog. A router subscribed to it keeps its last rules
 and reports the failed refresh.

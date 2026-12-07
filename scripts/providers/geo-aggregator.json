@@ -1,0 +1,285 @@
+{
+  "name": "Geo-Aggregator",
+  "sources": [
+    {
+      "id": "geo-aggregator-1",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/1/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/1/(1[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/1/115.txt": "115"}
+    },
+    {
+      "id": "geo-aggregator-2",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/2/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/2/(2[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/2/2ch.txt": "2ch"}
+    },
+    {
+      "id": "geo-aggregator-3",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/3/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/3/(3[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/3/36kr.txt": "36kr"}
+    },
+    {
+      "id": "geo-aggregator-4",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/4/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/4/(4[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/4/4399.txt": "4399"}
+    },
+    {
+      "id": "geo-aggregator-5",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/5/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/5/(5[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/5/51job.txt": "51job"}
+    },
+    {
+      "id": "geo-aggregator-6",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/6/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/6/(6[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/6/6park.txt": "6park"}
+    },
+    {
+      "id": "geo-aggregator-7",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/7/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/7/(7[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/7/7tv.txt": "7tv"}
+    },
+    {
+      "id": "geo-aggregator-8",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/8/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/8/(8[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/8/800best.txt": "800best"}
+    },
+    {
+      "id": "geo-aggregator-9",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/9/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/9/(9[^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/9/928plus.txt": "928plus"}
+    },
+    {
+      "id": "geo-aggregator-a",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/a/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/a/([aA][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/a/aamgame.txt": "aamgame"}
+    },
+    {
+      "id": "geo-aggregator-b",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/b/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/b/([bB][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/b/b3log.txt": "b3log"}
+    },
+    {
+      "id": "geo-aggregator-c",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/c/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/c/([cC][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/c/c-span.txt": "c-span"}
+    },
+    {
+      "id": "geo-aggregator-d",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/d/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/d/([dD][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/d/dailymail.txt": "dailymail"}
+    },
+    {
+      "id": "geo-aggregator-e",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/e/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/e/([eE][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/e/ea.txt": "ea"}
+    },
+    {
+      "id": "geo-aggregator-f",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/f/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/f/([fF][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/f/f-droid.txt": "f-droid"}
+    },
+    {
+      "id": "geo-aggregator-g",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/g/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/g/([gG][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/g/ga.txt": "ga"}
+    },
+    {
+      "id": "geo-aggregator-h",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/h/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/h/([hH][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/h/habr.txt": "habr"}
+    },
+    {
+      "id": "geo-aggregator-i",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/i/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/i/([iI][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/i/ibkr.txt": "ibkr"}
+    },
+    {
+      "id": "geo-aggregator-j",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/j/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/j/([jJ][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/j/jable.txt": "jable"}
+    },
+    {
+      "id": "geo-aggregator-k",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/k/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/k/([kK][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/k/kaggle.txt": "kaggle"}
+    },
+    {
+      "id": "geo-aggregator-l",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/l/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/l/([lL][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/l/la.txt": "la"}
+    },
+    {
+      "id": "geo-aggregator-m",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/m/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/m/([mM][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/m/ma.txt": "ma"}
+    },
+    {
+      "id": "geo-aggregator-n",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/n/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/n/([nN][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/n/n26.txt": "n26"}
+    },
+    {
+      "id": "geo-aggregator-o",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/o/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/o/([oO][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/o/oan.txt": "oan"}
+    },
+    {
+      "id": "geo-aggregator-p",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/p/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/p/([pP][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/p/pa.txt": "pa"}
+    },
+    {
+      "id": "geo-aggregator-q",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/q/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/q/([qQ][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/q/qa.txt": "qa"}
+    },
+    {
+      "id": "geo-aggregator-r",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/r/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/r/([rR][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/r/radiko.txt": "radiko"}
+    },
+    {
+      "id": "geo-aggregator-s",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/s/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/s/([sS][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/s/sa.txt": "sa"}
+    },
+    {
+      "id": "geo-aggregator-t",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/t/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/t/([tT][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/t/t2-ru.txt": "t2-ru"}
+    },
+    {
+      "id": "geo-aggregator-u",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/u/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/u/([uU][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/u/ua.txt": "ua"}
+    },
+    {
+      "id": "geo-aggregator-v",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/v/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/v/([vV][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/v/v2ray.txt": "v2ray"}
+    },
+    {
+      "id": "geo-aggregator-w",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/w/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/w/([wW][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/w/w3schools.txt": "w3schools"}
+    },
+    {
+      "id": "geo-aggregator-x",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/x/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/x/([xX][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/x/x.txt": "x"}
+    },
+    {
+      "id": "geo-aggregator-y",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/y/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/y/([yY][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/y/yahoo.txt": "yahoo"}
+    },
+    {
+      "id": "geo-aggregator-z",
+      "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/z/{}.txt",
+      "tree": "Ground-Zerro/Geo-Aggregator@main",
+      "path": "source/z/([zZ][^/]*)\\.txt",
+      "floor": 1,
+      "examples": {"source/z/z-library.txt": "z-library"}
+    }
+  ]
+}

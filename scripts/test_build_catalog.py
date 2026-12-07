@@ -350,6 +350,44 @@ class BuildAllTest(unittest.TestCase):
         self.assertEqual(files["other"]["sources"][0]["names"], ["de", "us"])
 
 
+class GeoAggregatorTest(unittest.TestCase):
+    def test_publishes_all_supported_tags_with_their_original_urls(self):
+        tree = "Ground-Zerro/Geo-Aggregator@main"
+        raw = "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/"
+        geo = next(p for p in bc.load_providers() if p.id == "geo-aggregator")
+        tags = [symbol + "-example" for symbol in "123456789abcdefghijklmnopqrstuvwxyz"]
+        tags += ["ru", "us", "ru-blocked", "private", "Telegram", "category-social-media-!cn@cn"]
+        eligible = {f"source/{tag[0].lower()}/{tag}.txt": tag for tag in tags}
+        entries = [(path, MAX_LIST_BYTES if tag == "us" else 1) for path, tag in eligible.items()]
+        entries += [
+            ("source/y/y-empty.txt", 0),
+            ("source/y/y-oversized.txt", MAX_LIST_BYTES + 1),
+            ("source/y/y invalid.txt", 1),
+            ("source/y/y" + "x" * 128 + ".txt", 1),
+            ("source/y/nested/y-nested.txt", 1),
+            ("source1/y-legacy.txt", 1),
+            ("source/y/y-example.txt.gz", 1),
+            ("db/database.json", 1),
+        ]
+
+        with tempfile.TemporaryDirectory() as root:
+            with mock.patch.object(bc, "fetch_tree", return_value=entries) as fetch:
+                ls = listings()
+                ls.update(bc.list_sources(root, geo.sources))
+                fetch.assert_called_once_with(tree)
+            rc = bc.publish(root, [geo], lambda sources: ls, NOW)
+            self.assertEqual(rc, 0)
+            index = bc.read_json(os.path.join(root, "catalog.json"))
+            self.assertEqual(index["providers"][-1], {"id": "geo-aggregator", "name": "Geo-Aggregator"})
+            self.assertEqual(set(by_id(index)), set(bc.BUILTIN_NAMES))
+            path = os.path.join(root, "catalog", "geo-aggregator.json")
+            catalog = bc.read_json(path)
+            self.assertLessEqual(os.path.getsize(path), MAX_CATALOG_BYTES)
+
+        actual = [(tag, src["url"].replace("{}", tag)) for src in catalog["sources"] for tag in src["names"]]
+        self.assertCountEqual(actual, [(tag, raw + path) for path, tag in eligible.items()])
+
+
 class PublishTest(unittest.TestCase):
     def setUp(self):
         self.root = tempfile.mkdtemp()
