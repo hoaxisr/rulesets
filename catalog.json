@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T13:28:21Z",
+  "generated": "2026-12-07T13:47:21Z",
   "sources": [
     {
       "id": "sagernet",
@@ -2062,6 +2062,10 @@
     {
       "id": "hoaxisr",
       "name": "hoaxisr"
+    },
+    {
+      "id": "geo-aggregator",
+      "name": "Geo-Aggregator"
     },
     {
       "id": "itdog",
