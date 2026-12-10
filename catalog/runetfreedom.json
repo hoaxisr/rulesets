@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T13:28:21Z",
+  "generated": "2026-12-10T14:01:16Z",
   "sources": [
     {
       "id": "runetfreedom-geosite",
@@ -1494,6 +1494,7 @@
         "qimao",
         "qingcloud",
         "qingtingfm",
+        "qingtingfm@ads",
         "qiniu",
         "qixin",
         "qnap",
