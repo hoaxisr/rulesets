@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hangouts.googleapis.com",
+        "meet.google.com",
+        "meetings.googleapis.com",
+        "turns.goog"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "74.125.250.0/24",
+        "74.125.247.128/32",
+        "142.250.82.0/24",
+        "2001:4860:4864:5::/64",
+        "2001:4860:4864:4:8000::/128",
+        "2001:4860:4864:6::/64"
+      ]
+    }
+  ]
+}
