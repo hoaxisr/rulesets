@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T14:01:16Z",
+  "generated": "2026-12-19T10:08:00Z",
   "sources": [
     {
       "id": "runetfreedom-geosite",
@@ -892,6 +892,7 @@
         "googlefcm",
         "googlefcm@!cn",
         "goproxy",
+        "goqsystem",
         "gracg",
         "grafanalabs",
         "grapheneos",

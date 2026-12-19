@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T13:47:21Z",
+  "generated": "2026-12-19T10:08:00Z",
   "sources": [
     {
       "id": "geo-aggregator-1",
@@ -771,6 +771,7 @@
         "google-trust-services",
         "googlefcm",
         "goproxy",
+        "goqsystem",
         "gp",
         "gq",
         "gr",
