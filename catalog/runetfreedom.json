@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:08:00Z",
+  "generated": "2026-12-20T10:14:09Z",
   "sources": [
     {
       "id": "runetfreedom-geosite",
@@ -1279,6 +1279,7 @@
         "mozilla",
         "mozilla@ads",
         "mozilla@telemetry",
+        "mrbeast",
         "msi",
         "msn",
         "msn@ads",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:08:00Z",
+  "generated": "2026-12-20T10:14:09Z",
   "sources": [
     {
       "id": "geo-aggregator-1",
@@ -1188,6 +1188,7 @@
         "mp",
         "mq",
         "mr",
+        "mrbeast",
         "ms",
         "msi",
         "msn",
