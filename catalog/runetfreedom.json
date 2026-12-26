@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:14:09Z",
+  "generated": "2026-12-26T11:04:15Z",
   "sources": [
     {
       "id": "runetfreedom-geosite",
@@ -328,6 +328,8 @@
         "category-blog-cn",
         "category-bourse-ir",
         "category-browser-!cn",
+        "category-captcha",
+        "category-captcha@cn",
         "category-cas",
         "category-cas@cn",
         "category-cdn-!cn",
