@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T11:04:15Z",
+  "generated": "2026-12-29T12:45:55Z",
   "sources": [
     {
       "id": "geo-aggregator-1",
@@ -1127,6 +1127,7 @@
         "me",
         "meadjohnson",
         "mediachinesegroup",
+        "mediascope-ru",
         "medium",
         "meduza",
         "mega",
@@ -1470,6 +1471,7 @@
         "riot",
         "ro",
         "roblox",
+        "roborock",
         "rockstar",
         "roku",
         "rossiyasegodnya",
@@ -1623,6 +1625,7 @@
         "suishouji",
         "sumkoo",
         "suning",
+        "suno",
         "supercell",
         "supersonic",
         "surflite",
@@ -1785,6 +1788,7 @@
       "id": "geo-aggregator-v",
       "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/v/{}.txt",
       "names": [
+        "v2ex",
         "v2ray",
         "v8",
         "va",
@@ -1918,6 +1922,7 @@
       "id": "geo-aggregator-y",
       "url": "https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/source/y/{}.txt",
       "names": [
+        "yadro",
         "yahoo",
         "yandex",
         "ycombinator",
