@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T12:45:55Z",
+  "generated": "2026-12-30T11:58:51Z",
   "sources": [
     {
       "id": "sagernet",
@@ -1770,6 +1770,7 @@
         "tiktok",
         "tiktok@!cn",
         "tiktok@ads",
+        "tiktok@telemetry",
         "tilda",
         "timeweb",
         "tinyurl",
@@ -1931,6 +1932,7 @@
         "woolite",
         "woolite@cn",
         "wordpress",
+        "wordpress@telemetry",
         "wps",
         "wsj",
         "wwe",
@@ -1973,7 +1975,6 @@
         "xunlei",
         "xvideos",
         "yadro",
-        "yadro@telemetry",
         "yahoo",
         "yahoo@ads",
         "yahoo@cn",
